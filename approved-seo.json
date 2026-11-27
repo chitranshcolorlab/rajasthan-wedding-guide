@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-11-11T04:46:21.614Z",
+  "generatedAt": "2026-11-27T12:23:35.738Z",
   "keys": [
     "ajmer|ajmer|wedding planners",
+    "didwana-kuchaman|didwana|band, dhol & ghodi",
+    "didwana-kuchaman|didwana|decorators & tent house",
     "didwana-kuchaman|didwana|makeup artists",
     "didwana-kuchaman|didwana|photographers & films",
     "didwana-kuchaman|didwana|wedding rental dresses",
-    "didwana-kuchaman|didwana|wedding venues"
+    "didwana-kuchaman|didwana|wedding venues",
+    "jaipur|jaipur|caterers",
+    "jaipur|jaipur|dj & entertainment",
+    "jaipur|jaipur|makeup artists",
+    "jaipur|jaipur|photographers & films"
   ],
   "vendors": [
     {
@@ -28,6 +34,55 @@
       "district": "Ajmer",
       "city": "Ajmer",
       "category": "Wedding Planners"
+    },
+    {
+      "id": "RWG-20261125-153225-767",
+      "business": "Star sheesha ",
+      "district": "Jaipur",
+      "city": "Jaipur",
+      "category": "Caterers"
+    },
+    {
+      "id": "RWG-20261125-153714-707",
+      "business": "Amritadubey_makeover",
+      "district": "Jaipur",
+      "city": "Jaipur",
+      "category": "Makeup Artists"
+    },
+    {
+      "id": "RWG-20261125-161809-843",
+      "business": "Prashantt Jr. ",
+      "district": "Jaipur",
+      "city": "Jaipur",
+      "category": "DJ & Entertainment"
+    },
+    {
+      "id": "RWG-20261125-164331-228",
+      "business": "AB_ENTERTAINMENT Punjabi Dhol Teams ",
+      "district": "Didwana-Kuchaman",
+      "city": "Didwana",
+      "category": "Band, Dhol & Ghodi"
+    },
+    {
+      "id": "RWG-20261125-165524-286",
+      "business": "Shree Krishna Marriage Event",
+      "district": "Didwana-Kuchaman",
+      "city": "Didwana",
+      "category": "Decorators & Tent House"
+    },
+    {
+      "id": "RWG-20261126-020332-407",
+      "business": "Dream Art Studio",
+      "district": "Didwana-Kuchaman",
+      "city": "Didwana",
+      "category": "Photographers & Films"
+    },
+    {
+      "id": "RWG-20261126-112701-401",
+      "business": "The cinemaline studio ",
+      "district": "Jaipur",
+      "city": "Jaipur",
+      "category": "Photographers & Films"
     },
     {
       "id": "RWG-REAL-CHITRANSH",
