@@ -65,7 +65,7 @@
     document.querySelectorAll('.grid .card').forEach(card => {
       const category = new URL(card.href).searchParams.get('category');
       const count = categories.filter(value => vendorDirectory.sameCat(value, category)).length;
-      card.querySelector('.listing-count').textContent = count + (count === 1 ? ' listing' : ' listings');
+      card.querySelector('.listing-count').textContent = count === 0 ? 'No listings yet' : count + (count === 1 ? ' listing' : ' listings');
     });
   }).catch(error => console.error('Could not load listing counts', error));
 </script></body></html>
